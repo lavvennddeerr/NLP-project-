@@ -1,0 +1,7 @@
+Solar panels turn sunlight into electricity without smoke or noise. Each panel contains many small cells made of silicon. When light hits a cell, it pushes electrons through the material and creates an electric current. An inverter then changes this current into the form that homes and offices can use.
+
+The price of solar panels has fallen quickly during the last fifteen years. Factories now produce them in large numbers, and engineers have improved their efficiency. A family can install a small system on the roof and cut a large part of its monthly electricity bill.
+
+Solar power also has clear limits. Panels produce nothing at night and much less energy on cloudy days. For this reason, many homes store extra energy in batteries or stay connected to the national grid. Dust can also reduce the output, so owners must clean the glass regularly.
+
+Countries with strong sunshine have a great advantage. Desert regions receive bright light for most of the year, and empty land is easy to find. Large solar farms in these regions already supply power to entire cities. Experts expect this share to grow as batteries become cheaper and safer.
