@@ -1,0 +1,6 @@
+pair,type,cosine,jaccard,score,verdict,expected
+T1,Identical,1.000,1.000,100.0,High,High
+T2,Word forms,0.948,0.874,91.1,High,High
+T3,Reordered,0.926,0.669,79.8,High,High
+T4,Half copied,0.488,0.330,40.9,Medium,Medium
+T5,Unrelated,0.004,0.000,0.2,Low,Low
